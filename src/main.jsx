@@ -352,47 +352,37 @@ function Events() {
     <section className="event" aria-labelledby="event-title">
       <figure className="event-poster">
         <img
-          src="./albino-jasenausko-festivalis.jpg"
-          alt="Albino Jasenausko sakralinės muzikos festivalio plakatas"
-          width="1206"
-          height="1707"
+          src="./advent.jpg"
+          alt="Advento vainiko palaiminimo plakatas su mėlynu vainiku, auksiniu kaspinu ir žvake"
+          width="1200"
+          height="1697"
         />
       </figure>
       <div className="event-copy">
-        <h2 id="event-title">🎶 Sakralinė muzika, kuri paliečia širdį...</h2>
+        <h2 id="event-title">Advento vainiko palaiminimas</h2>
         <p>
-          Lapkričio 8 d. kviečiame į ypatingą muzikinę patirtį –{" "}
-          <em>Albino Jasenausko sakralinės muzikos festivalį</em>, kuriame
-          skambės ir Mažeikių kultūros centro kamerinio choro <em>„Sandora“</em>{" "}
-          balsai.
+          ✨ Adventas – tai laikas sustoti, nurimti ir įsileisti šviesą į savo
+          širdis.🕯️
         </p>
         <p>
-          Džiaugiamės galėdami būti šio prasmingo muzikinio susitikimo dalimi ir
-          dalintis tuo, kas mus vienija – meile muzikai, jos grožiui ir dvasinei
-          gelmei.
+          Džiaugiamės, kad Mažeikių KC kamerinis choras „Sandora“ pakviestas
+          savo giesmėmis prisidėti prie gražios Advento pradžios tradicijos –
+          Advento vainiko palaiminimo Mažeikiuose. 💙
         </p>
-        <div className="event-participants">
-          <p>✨ Festivalyje taip pat dalyvaus:</p>
-          <p>🎼 Eglė Šeduikytė-Korienė – vargonininkė, muzikologė, pedagogė</p>
-          <p>🎼 Jurga Šeduikytė – dainininkė, muzikos kūrėja</p>
-        </div>
+        <p>
+          Kviečiame susitikti, pabūti bendrystėje ir kartu pasitikti šį ypatingą
+          laukimo laiką.
+        </p>
         <div className="event-details">
-          <p>📍 Šv. Antano Paduviečio katedra, Telšiai</p>
-          <p>📅 Lapkričio 8 d.</p>
-          <p>🕐 13.00 val.</p>
+          <p>📍 V. Burbos skveras, Mažeikiai</p>
+          <p>📅 Lapkričio 29 d.</p>
+          <p>🕜 13.30 val.</p>
         </div>
         <p className="event-invitation">
-          <em>
-            Kviečiame sustoti kasdienybės skuboje ir leisti muzikai prabilti į
-            širdį.
-          </em>{" "}
-          🤍
+          Tegul Advento šviesa, muzika ir bendrystė sušildo mūsų visų širdis.✨
         </p>
-        <p>
-          Su meile muzikai –
-          <br />
-          Mažeikių kultūros centro kamerinis choras „Sandora“
-        </p>
+        <p>Iki susitikimo! 💙</p>
+        <p>#Sandora #Adventas #Mažeikiai #AdventoVainikas #Bendrystė</p>
       </div>
     </section>
   );

@@ -438,18 +438,15 @@ h1 em {
   font-size: 17px;
   line-height: 1.8;
 }
-.event-participants,
 .event-details {
   margin: 30px 0;
   padding: 24px 0;
   border-top: 1px solid #b6924860;
   border-bottom: 1px solid #b6924860;
 }
-.event-participants p,
 .event-details p {
   margin-bottom: 10px;
 }
-.event-participants p:last-child,
 .event-details p:last-child {
   margin-bottom: 0;
 }
