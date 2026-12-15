@@ -28,6 +28,7 @@ Maintain this project as a polished, lightweight choir website. Follow the user'
 
 ## Content and assets
 
+- Keep Galerija videos newest first. Insert each new batch at the start of `galleryVideos` in the order the user supplied the links. Preserve the relative order of older videos and avoid duplicate video IDs.
 - Store site-owned static images in `public/` and reference them with paths compatible with the configured Vite base.
 - Give meaningful images useful Lithuanian alt text. Mark purely decorative elements as hidden from assistive technology.
 - Keep temporary URLs and copy clearly replaceable. Current placeholder social URLs may remain until the user provides the real YouTube, Instagram, and Facebook links.

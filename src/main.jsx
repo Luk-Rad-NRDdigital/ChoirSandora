@@ -254,11 +254,11 @@ function SocialLinks() {
 }
 
 const galleryVideos = [
+  "m_vLFsBHg-o",
+  "fZkbVBLcEDw",
   "zFxXZjmz-Ms",
   "-_OcyCtc5D4",
   "9i5UbPBU5ZQ",
-  "m_vLFsBHg-o",
-  "fZkbVBLcEDw",
 ];
 
 function Gallery() {
