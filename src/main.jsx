@@ -253,7 +253,13 @@ function SocialLinks() {
   );
 }
 
-const galleryVideos = ["zFxXZjmz-Ms", "-_OcyCtc5D4", "9i5UbPBU5ZQ"];
+const galleryVideos = [
+  "zFxXZjmz-Ms",
+  "-_OcyCtc5D4",
+  "9i5UbPBU5ZQ",
+  "m_vLFsBHg-o",
+  "fZkbVBLcEDw",
+];
 
 function Gallery() {
   return (
@@ -352,37 +358,37 @@ function Events() {
     <section className="event" aria-labelledby="event-title">
       <figure className="event-poster">
         <img
-          src="./advent.jpg"
-          alt="Advento vainiko palaiminimo plakatas su mėlynu vainiku, auksiniu kaspinu ir žvake"
-          width="1200"
-          height="1697"
+          src="./telsiai.jpg"
+          alt="Gruodžio 18–20 d. Telšių kalėdinio miestelio programos plakatas"
+          width="1206"
+          height="1709"
         />
       </figure>
       <div className="event-copy">
-        <h2 id="event-title">Advento vainiko palaiminimas</h2>
+        <h2 id="event-title">🎄 Kalėdinės muzikos skambesys Telšiuose!</h2>
         <p>
-          ✨ Adventas – tai laikas sustoti, nurimti ir įsileisti šviesą į savo
-          širdis.🕯️
+          Gruodžio 19 d. Mažeikių kultūros centro kamerinis choras „Sandora“
+          svečiuosis Telšių kalėdiniame miestelyje ir dovanos klausytojams
+          šventinės muzikos akimirkas.
         </p>
         <p>
-          Džiaugiamės, kad Mažeikių KC kamerinis choras „Sandora“ pakviestas
-          savo giesmėmis prisidėti prie gražios Advento pradžios tradicijos –
-          Advento vainiko palaiminimo Mažeikiuose. 💙
+          Skambės visame pasaulyje pamėgtos kalėdinės melodijos ir lietuviški
+          kalėdiniai kūriniai, pripildantys širdis šilumos, šviesos ir šventinio
+          laukimo.
         </p>
         <p>
-          Kviečiame susitikti, pabūti bendrystėje ir kartu pasitikti šį ypatingą
-          laukimo laiką.
+          Kviečiame susitikti, pasimėgauti muzikos skambesiu ir drauge pajusti
+          artėjančių Šv. Kalėdų dvasią! ✨
         </p>
         <div className="event-details">
-          <p>📍 V. Burbos skveras, Mažeikiai</p>
-          <p>📅 Lapkričio 29 d.</p>
-          <p>🕜 13.30 val.</p>
+          <p>📍 Kalėdinis miestelis Telšiuose</p>
+          <p>📅 Gruodžio 19 d. 16:45, šeštadienį</p>
         </div>
-        <p className="event-invitation">
-          Tegul Advento šviesa, muzika ir bendrystė sušildo mūsų visų širdis.✨
+        <p className="event-invitation">Iki pasimatymo Telšiuose! ❤️</p>
+        <p>
+          #ChorasSandora #MažeikiųKultūrosCentras #KalėdosTelšiuose
+          #KalėdinėMuzika
         </p>
-        <p>Iki susitikimo! 💙</p>
-        <p>#Sandora #Adventas #Mažeikiai #AdventoVainikas #Bendrystė</p>
       </div>
     </section>
   );
